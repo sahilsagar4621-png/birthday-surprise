@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <div id="page1" class="page active">
+        <h1 class="title">🎂 Happy Birthday, Ankita ✨</h1>
+        <p class="subtitle">I’ve prepared something magical for you</p>
+        <button class="magicBtn" onclick="startMagic()">Show The Magic ✨</button>
+    </div>
+
+    <div id="page2" class="page">
+        <h2 class="title2">Pop the balloons, Mam! 🎈</h2>
+        <div class="balloon-container">
+            <div class="balloon red" onclick="popBalloon(0, this)"><span></span></div>
+            <div class="balloon pink" onclick="popBalloon(1, this)"><span></span></div>
+            <div class="balloon yellow" onclick="popBalloon(2, this)"><span></span></div>
+            <div class="balloon purple" onclick="popBalloon(3, this)"><span></span></div>
+            <div class="balloon blue" onclick="popBalloon(4, this)"><span></span></div>
+        </div>
+    </div>
+
+    <div id="popup">
+        <span id="closeBtn" onclick="closePopup()">✖</span>
+        <img id="popupImg" src="" alt="Surprise">
+        <p id="popupText"></p>
+        <div class="hearts"></div>
+    </div>
+
+    <div id="page3" class="page">
+        <div class="finalCard">
+            <h1>🎉 Happy Birthday, Bhoot 🎁🎉</h1>
+            <p id="finalMessage"></p>
+        </div>
+    </div>
+
+    <audio id="popSound" src="pop.mp3"></audio>
+    <audio id="confettiSound" src="sound.mp3"></audio>
+
+    <audio id="bgMusic" loop>
+    <source src="background.mp3" type="audio/mpeg"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
